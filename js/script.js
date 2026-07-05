@@ -1,82 +1,267 @@
 // ============================================
-// 📦 PRODUKTE - HIER PREISE & BILDER ÄNDERN!
+// 📦 PRODUKTE
 // ============================================
 const products = {
     "Streaming Accounts": [
-        { id: 1, name: "Netflix Premium", price: 4.99, oldPrice: 14.99, image: "images/netflix.jpg", stock: "Auf Lager", badge: null },
-        { id: 2, name: "Disney+ Premium", price: 3.99, oldPrice: 11.99, image: "pic/disney+.jpg", stock: "Auf Lager", badge: null },
-        { id: 3, name: "Amazon Prime", price: 3.49, oldPrice: 8.99, image: "images/prime.jpg", stock: "Auf Lager", badge: "Beliebt" },
-        { id: 4, name: "Paramount+", price: 2.99, oldPrice: 7.99, image: "pic/paramount.jpg", stock: "Auf Lager", badge: null },
-        { id: 5, name: "Crunchyroll", price: 2.49, oldPrice: 6.99, image: "images/crunchyroll.jpg", stock: "Auf Lager", badge: null },
-        { id: 6, name: "HBO Max", price: 3.99, oldPrice: 9.99, image: "images/hbo.jpg", stock: "Nur noch 5", badge: null },
-        { id: 7, name: "Sky Showtime", price: 2.99, oldPrice: 7.99, image: "images/sky.jpg", stock: "Auf Lager", badge: null }
+        { id: 1, name: "Netflix Lifetime", price: 5.99, image: "images/netflix.jpg", stock: "Auf Lager", badge: null },
+        { id: 2, name: "Disney+ Premium", price: 3.99, image: "images/disney+.jpg", stock: "Auf Lager", badge: null },
+        { id: 4, name: "Paramount+ USA", price: 2.99, image: "images/paramount.png", stock: "Auf Lager", badge: null },
+        { id: 877, name: "Paramount+ EU", price: 2.99, image: "images/paramount.png", stock: "Auf Lager", badge: null },
+        { id: 5, name: "Crunchyroll", price: 4.99, image: "images/crunchroll.jpg", stock: "Auf Lager", badge: null },
+        { id: 6, name: "HBO Max", price: 4.99, image: "images/hbo.jpg", stock: "Nur noch 5", badge: null },
+        {
+            id: 456,
+            name: "DAZN Accounts",
+            price: 1.5,
+            image: "images/dazn.jpg",
+            stock: "Auf Lager",
+            badge: "Top",
+            variants: [
+                { name: "DAZN Spain", price: 1.5 },
+                { name: "DAZN Italy", price: 2 },
+                { name: "DAZN Uk", price: 2 },
+                { name: "DAZN USA", price: 2.5 },
+                { name: "DAZN France", price: 2.5 }
+            ]
+        }
     ],
     "Premium Accounts": [
-        { id: 8, name: "Spotify Premium", price: 3.99, oldPrice: 9.99, image: "images/spotify.jpg", stock: "Auf Lager", badge: "Bestseller" },
-        { id: 9, name: "YouTube Premium", price: 3.49, oldPrice: 11.99, image: "images/youtube.jpg", stock: "Auf Lager", badge: null },
-        { id: 10, name: "SoundCloud Go+", price: 2.49, oldPrice: 6.99, image: "images/soundcloud.jpg", stock: "Auf Lager", badge: null },
-        { id: 11, name: "Deezer Premium", price: 2.49, oldPrice: 6.99, image: "images/deezer.jpg", stock: "Auf Lager", badge: null }
+        { id: 8, name: "Spotify Premium", price: 5.99, image: "images/spotify.jpg", stock: "Auf Lager", badge: "Bestseller" },
+        { id: 9, name: "YouTube Premium", price: 3.99, image: "images/youtube.jpg", stock: "Auf Lager", badge: null },
+        { id: 11, name: "Deezer Premium", price: 3.49, image: "images/deezer.jpg", stock: "Auf Lager", badge: null },
+        { id: 1345324, name: "Capcut Pro Lifetime", price: 3.99, image: "images/capcut.jpg", stock: "Auf Lager", badge: null },
     ],
-    "Social & Chat": [
-        { id: 12, name: "Discord Nitro", price: 4.99, oldPrice: 9.99, image: "images/discord.jpg", stock: "Auf Lager", badge: "Beliebt" },
-        { id: 13, name: "Instagram Accounts", price: 5.99, oldPrice: 14.99, image: "images/instagram.jpg", stock: "Nur noch 3", badge: null },
-        { id: 14, name: "TikTok Accounts", price: 4.99, oldPrice: 12.99, image: "images/tiktok.jpg", stock: "Auf Lager", badge: null },
-        { id: 15, name: "Twitch Accounts", price: 3.99, oldPrice: 9.99, image: "images/twitch.jpg", stock: "Auf Lager", badge: null },
-        { id: 16, name: "YouTube Accounts", price: 3.49, oldPrice: 8.99, image: "images/youtube-acc.jpg", stock: "Auf Lager", badge: null },
-        { id: 17, name: "Snapchat Accounts", price: 2.99, oldPrice: 7.99, image: "images/snapchat.jpg", stock: "Auf Lager", badge: null }
+    "Social Media Accounts": [
+        {
+            id: 12342,
+            name: "Instagram",
+            price: 7.99,
+            image: "images/instagram.jpg",
+            stock: "Auf Lager",
+            badge: "Top",
+            variants: [
+                { name: "1k+ Follower Acc", price: 7.99 },
+                { name: "5k+ Follower Acc", price: 14.99 }
+            ]
+        },
+        {
+            id: 23244,
+            name: "Discord Accounts",
+            price: 0.49,
+            image: "images/discord.jpg",
+            stock: "Auf Lager",
+            badge: "Top",
+            variants: [
+                { name: "Discord Nitro ACC", price: 8.99 },
+                { name: "2016 ACC", price: 9.99 },
+                { name: "2017 ACC", price: 5.99 },
+                { name: "2018 ACC", price: 4.99 },
+                { name: "2019 ACC", price: 3.99 },
+                { name: "2020 ACC", price: 2.99 },
+                { name: "2021 ACC", price: 2.49 },
+                { name: "2023 ACC", price: 1.50 },
+                { name: "3+ Months aged Email + Phone verified", price: 2.99 },
+                { name: "1 Month Nitro + 2 Boost + Phoned verified", price: 3.99 },
+                { name: "3 Months Nitro + 2 Boost + Phone verified", price: 6.99 },
+                { name: "Email + Phone verified", price: 0.99 },
+                { name: "Email verified", price: 0.49 }
+            ]
+        },
+        {
+            id: 12342,
+            name: "Twitch Accounts",
+            price: 0.5,
+            image: "images/twitch.jpg",
+            stock: "Auf Lager",
+            badge: "Top",
+            variants: [
+                { name: "Fresh Acc", price: 0.5 },
+                { name: "100+ Follower Acc", price: 2 },
+                { name: "500+ Follower Acc", price: 5 },
+                { name: "2000+ Follower Acc", price: 7 },
+                { name: "5000+ Follower Acc", price: 10 },
+                { name: "10k+ Follower Acc", price: 13 }
+            ]
+        },
+        {
+            id: 11232,
+            name: "Tik Tok Accounts",
+            price: 6,
+            image: "images/tiktok.jpg",
+            stock: "Auf Lager",
+            badge: "Top",
+            variants: [
+                { name: "1k+ Follower Acc", price: 6 },
+                { name: "10k+ Follower Acc", price: 22 },
+                { name: "20k+ Follower Acc", price: 35 }
+            ]
+        },
+        { id: 40, name: "Gmail 2022 - 2024 Accounts", price: 2.99, image: "images/gmail.jpg", stock: "Auf Lager", badge: null },
     ],
     "Tools & Services": [
-        { id: 18, name: "VPN Premium", price: 3.99, oldPrice: 11.99, image: "images/vpn.jpg", stock: "Auf Lager", badge: "Top" },
-        { id: 19, name: "Email Accounts", price: 2.49, oldPrice: 6.99, image: "images/email.jpg", stock: "Auf Lager", badge: null },
-        { id: 20, name: "Server Boosts", price: 1.99, oldPrice: 4.99, image: "images/boost.jpg", stock: "Auf Lager", badge: null }
+        { id: 18, name: "NordVPN Lifetime", price: 3.99, image: "images/nordvpn.jpg", stock: "Auf Lager", badge: "Top" },
+        { id: 28, name: "CyberGhost 1 Year", price: 2.99, image: "images/cyberghost.jpg", stock: "Auf Lager", badge: null },
+        { id: 29, name: "TunnelBear Premium", price: 2.99, image: "images/tunnelbear.jpg", stock: "Auf Lager", badge: null },
+        { id: 30, name: "IpVanish 1 Year", price: 2.49, image: "images/ipvanish.jpg", stock: "Auf Lager", badge: null },
+        { id: 31, name: "Pure VPN Lifetime", price: 3.99, image: "images/purevpn.jpg", stock: "Auf Lager", badge: null },
+        { id: 32, name: "Mullvad VPN", price: 6.99, image: "images/mullvad.jpg", stock: "Auf Lager", badge: null },
+        { id: 33, name: "Hotspot Shield Premium", price: 4.99, image: "images/hotshield.jpg", stock: "Auf Lager", badge: null },
+        { id: 34, name: "Express VPN", price: 2.99, image: "images/expressvpn.jpg", stock: "Auf Lager", badge: null },
+        
+       
+    ],
+    "KI Acc.": [
+        {
+            id: 1342532,
+            name: "KI Accounts",
+            price: 2,
+            image: "images/gemini.jpg",
+            stock: "Auf Lager",
+            badge: "Top",
+            variants: [
+                { name: "Gemini Pro 4 Months", price: 2 },
+                { name: "Pro + antigravity 2 Years", price: 7 },
+                
+            ]
+        },
+
+        
+     { id: 41, name: "Chat GPT+", price: 8.99, image: "images/chatgpt.jpg", stock: "Auf Lager", badge: null }
+        
     ],
     "Gaming Accounts": [
-        { id: 21, name: "FiveM Accounts", price: 6.99, oldPrice: 19.99, image: "images/fivem.jpg", stock: "Nur noch 2", badge: null },
-        { id: 22, name: "Steam Accounts", price: 7.99, oldPrice: 24.99, image: "images/steam.jpg", stock: "Auf Lager", badge: "Beliebt" },
-        { id: 23, name: "Epic Games", price: 5.99, oldPrice: 14.99, image: "images/epic.jpg", stock: "Auf Lager", badge: null },
-        { id: 24, name: "Rockstar Accounts", price: 6.99, oldPrice: 19.99, image: "images/rockstar.jpg", stock: "Auf Lager", badge: null },
-        { id: 25, name: "Minecraft Accounts", price: 4.99, oldPrice: 12.99, image: "images/minecraft.jpg", stock: "Auf Lager", badge: null },
-        { id: 26, name: "Valorant Accounts", price: 8.99, oldPrice: 29.99, image: "images/valorant.jpg", stock: "Nur noch 4", badge: null },
-        { id: 27, name: "Fortnite Accounts", price: 7.99, oldPrice: 24.99, image: "images/fortnite.jpg", stock: "Auf Lager", badge: "Top" }
+        { id: 22, name: "Steam Account | Ready | Fresh", price: 0.09, image: "images/steam.jpg", stock: "Auf Lager", badge: "Beliebt" },
+        { id: 25, name: "Minecraft Account", price: 6.99, image: "images/minecraft.jpg", stock: "Auf Lager", badge: null },
+    
+        {
+            id: 60,
+            name: "Valorant Accounts",
+            price: 5,
+            image: "images/valorant.jpg",
+            stock: "Auf Lager",
+            badge: null,
+            variants: [
+                { name: "EU - Level 1-20 Ranked Ready", price: 5, description: "Fresh Account, ready for ranked", features: ["Level 1-20", "EU Server", "Ranked Ready"] },
+                { name: "EU - Level 1-20 + Knife", price: 14.99, description: "Account mit Knife und Skins", features: ["Level 1-20", "Knife Skin", "1000-3000 VP", "EU Server"] },
+                { name: "EU - Level 40-100 + Skins", price: 24.99, description: "High Level Account mit vielen Skins", features: ["Level 40-100", "+ Knives", "3000VP - 10000VP"] },
+                { name: "EU - Level 50-200 + Skins", price: 34.99, description: "High Level Account mit vielen Skins", features: ["Level 50-200", "+ Knives", "5000VP - 20000VP"] },
+                { name: "EU - Level 100-300 + Skins", price: 49.50, description: "High Level Account mit vielen Skins", features: ["Level 100-300", "+ Knives", "30000VP - 55000VP"] }
+            ]
+        },
+
+        {
+            id: 70,
+            name: "Fortnite Accounts",
+            price: 2.99,
+            image: "images/fortnite.jpg",
+            stock: "Auf Lager",
+            badge: "Top",
+            variants: [
+                { name: "3-10 Skins", price: 2.99, description: "Account mit 3-10 verschiedenen Skins", features: ["3-10 Skins", "Sofort verfügbar"] },
+                { name: "10-20 Skins", price: 5.99, description: "Account mit 10-20 verschiedenen Skins", features: ["10-20 Skins", "Sofort verfügbar"] },
+                { name: "20-50 Skins", price: 6.99, description: "Account mit 20-50 verschiedenen Skins", features: ["20-50 Skins", "Sofort verfügbar"] },
+                { name: "50-100 Skins", price: 9.99, description: "Account mit 50-100 verschiedenen Skins", features: ["50-100 Skins", "Sofort verfügbar"] },
+                { name: "100-150 Skins", price: 15.99, description: "Account mit 100-150 verschiedenen Skins", features: ["100-150 Skins", "Sofort verfügbar"] },
+                { name: "150-250 Skins", price: 19.99, description: "Account mit 150-250 verschiedenen Skins", features: ["150-250 Skins", "Sofort verfügbar"] },
+                { name: "250-400 Skins", price: 24.99, description: "Account mit 250-400 verschiedenen Skins", features: ["250-400 Skins", "Sofort verfügbar"] },
+                { name: "400-600 Skins", price: 54.99, description: "Account mit 400-600 verschiedenen Skins", features: ["400-600 Skins", "Sofort verfügbar"] },
+                { name: "OG STW + 100-200 Skins", price: 19.99, description: "Account mit 100-200 verschiedenen Skins", features: ["100-200 Skins", "OG Account", "Save the World"] },
+                { name: "Leviathan Axe + 100-200 Skins", price: 24.99, description: "Account mit Leviathan Axe Skin", features: ["100-200 Skins", "Leviathan Axe", "Rare Skin"] },
+                { name: "Minty Axe + 100-250 Skins", price: 24.99, description: "Account mit Minty Axe Skin", features: ["100-250 Skins", "Minty Axe", "Rare Skin"] },
+                { name: "350 Level + 14 + Tournament Ready", price: 24.99, description: "High-Level Account, bereit für Turniere", features: ["Level 350+", "Tournament Ready", "Competitive"] },
+                { name: "Travis Scott + 100-250 Skins", price: 44.99, description: "Account mit Travis Scott Skin", features: ["100-250 Skins", "Travis Scott", "Rare Skin"] },
+                { name: "Black Knight + 50-250 Skins", price: 85, description: "Account mit Black Knight Skin", features: ["50-250 Skins", "Black Knight", "OG Skin"] }
+            ]
+        },
+        
+        {
+            id: 123,
+            name: "Fortnite V-Bucks Accounts",
+            price: 5,
+            image: "images/fortnitevb.jpg",
+            stock: "Auf Lager",
+            badge: "Top",
+            variants: [
+                { name: "800-1200 V-Bucks", price: 5, description: "Account mit 800-1200 V-Bucks Guthaben", features: ["800-1200 V-Bucks", "Sofort verfügbar"] },
+                { name: "1500-2800 V-Bucks", price: 8, description: "Account mit 1500-2800 V-Bucks Guthaben", features: ["1500-2800 V-Bucks", "Sofort verfügbar"] },
+                { name: "5000-7000 V-Bucks", price: 20, description: "Account mit 5000-7000 V-Bucks Guthaben", features: ["5000-7000 V-Bucks", "Sofort verfügbar", "Bestes Preis-Leistungs-Verhältnis"] }
+            ]
+        },
+    
+        {
+            id: 90,
+            name: "Clash Royal Accounts",
+            price: 3,
+            image: "images/clashroyal.jpg",
+            stock: "Auf Lager",
+            badge: "Top",
+            variants: [
+                { name: "1000-2500 Trophies", price: 3 },
+                { name: "2500-5000 Trophies", price: 7 },
+                { name: "5000-7000 Trophies", price: 10 },
+                { name: "7000-10000 Trophies", price: 13 },
+                { name: "10000-12000 Trophies", price: 19 }
+            ]
+        },
+        {
+            id: 2345,
+            name: "Roblox Accounts",
+            price: 3,
+            image: "images/roblox.jpg",
+            stock: "Auf Lager",
+            badge: "Top",
+            variants: [
+                { name: "1000-2500 Robox Acc", price: 4 },
+                { name: "2500-5000 Robox Acc", price: 8 },
+                { name: "5000-10000 Robox Acc", price: 14 },
+                { name: "10000-15000 Robox Acc", price: 18 },
+                { name: "15000-25000 Robox Acc", price: 21 },
+                { name: "25000-50000 Robox Acc", price: 25 }
+            ]
+        }
     ]
 };
 
 // ============================================
-//  DISCORD WEBHOOK - HIER DEINE URL EINTRAGEN!
+// 🔐 DISCORD WEBHOOK
 // ============================================
-// Anleitung: Discord Server → Kanal → Bearbeiten → Integrationen → Webhooks → Neuer Webhook → URL kopieren
-const DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1513950453140815984/-Ev1AQvMw4SrWDfCoBmHCo9y4SQ1IC5N1sM12LhsQQ7FfwymK2RyDtyq4r9I3kdOtzec";
+const DISCORD_WEBHOOK_URL = "https://discord.com/api/webhooks/1521820477168025652/QENM4rdm6PoX9qmmkE69SoU0HudD-NXYZh7Rw2s17yYw2-wFdOT_-AxNoSbfvnw1h9LX";
+const PING_ROLE_ID = "1522544910916518008";
 
 // ============================================
 // 🛒 WARENKORB STATE
 // ============================================
-let cart = [];
-
+let cart = JSON.parse(localStorage.getItem('kriegerCart')) || [];
+let isCheckingOut = false;
 // ============================================
-//  PRODUKTE RENDERN
+// 🎨 INITIALISIERUNG
 // ============================================
 document.addEventListener('DOMContentLoaded', () => {
+    console.log('✅ KRIEGER Shop geladen');
     renderAllProducts();
     updateCartUI();
 });
 
+// ============================================
+// 📦 PRODUKTE RENDERN
+// ============================================
 function renderAllProducts() {
     const container = document.getElementById('products-container');
+    if (!container) return;
+    
     container.innerHTML = '';
 
     for (const [category, categoryProducts] of Object.entries(products)) {
         const categorySection = document.createElement('div');
         categorySection.className = 'category-section';
         
-        const categoryTitle = document.createElement('div');
-        categoryTitle.className = 'flex items-center gap-3 mb-8';
-        categoryTitle.innerHTML = `
-            <div class="h-px flex-1 bg-gradient-to-r from-transparent via-brand-500/50 to-transparent"></div>
-            <h3 class="text-2xl font-bold text-white px-4">${category}</h3>
-            <div class="h-px flex-1 bg-gradient-to-r from-transparent via-brand-500/50 to-transparent"></div>
+        // Kategorie Header mit Linie
+        const categoryHeader = document.createElement('div');
+        categoryHeader.className = 'category-header text-center mb-12';
+        categoryHeader.innerHTML = `
+            <h3 class="font-display text-4xl md:text-5xl font-bold text-white inline-block px-8 tracking-widest relative z-10">${category.toUpperCase()}</h3>
         `;
-        
-        categorySection.appendChild(categoryTitle);
+        categorySection.appendChild(categoryHeader);
 
         const productGrid = document.createElement('div');
         productGrid.className = 'grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6';
@@ -93,42 +278,41 @@ function renderAllProducts() {
 
 function createProductCard(product) {
     const card = document.createElement('div');
-    card.className = 'glass rounded-2xl p-6 hover:border-brand-500/50 transition-all duration-300 group relative overflow-hidden';
+    card.className = 'product-card glass rounded-lg p-6 relative group';
     
-    const badgeHTML = product.badge ? `
-        <div class="absolute top-4 right-4 bg-brand-500 text-white text-xs font-bold px-2 py-1 rounded-full z-10 shadow-lg shadow-brand-500/20">
-            ${product.badge.toUpperCase()}
-        </div>
-    ` : '';
+    const badgeHTML = product.badge ? `<div class="product-badge">${product.badge.toUpperCase()}</div>` : '';
+    
+    const stockClass = product.stock.includes('Nur noch') ? 'stock-low' : 'stock-available';
+    const stockBadge = `<span class="stock-badge ${stockClass}">${product.stock}</span>`;
 
-    const stockColor = product.stock.includes('Nur noch') ? 'text-yellow-400 bg-yellow-500/10 border-yellow-500/20' : 'text-green-400 bg-green-500/10 border-green-500/20';
+    const hasVariants = product.variants && product.variants.length > 0;
+    const buttonText = hasVariants ? 'AUSWÄHLEN' : 'KAUFEN';
+    const buttonAction = hasVariants ? `openVariantModal(${product.id})` : `addToCart(${product.id})`;
 
     card.innerHTML = `
         ${badgeHTML}
         <div class="flex flex-col h-full">
-            <div class="mb-4 overflow-hidden rounded-xl">
+            <div class="product-image-container mb-5">
                 <img src="${product.image}" alt="${product.name}" 
-                     class="w-full h-40 object-cover bg-slate-800 group-hover:scale-110 transition-transform duration-500"
-                     onerror="this.src='https://placehold.co/400x300/1e293b/6366f1?text=${encodeURIComponent(product.name)}'">
+                     class="w-full h-48 object-cover"
+                     onerror="this.src='https://placehold.co/400x300/1a1a1a/ffffff?text=${encodeURIComponent(product.name)}'">
             </div>
             
-            <div class="flex justify-between items-start mb-3">
-                <span class="${stockColor} text-xs font-bold px-2 py-1 rounded-full border">
-                    ${product.stock}
-                </span>
+            <div class="mb-4">
+                ${stockBadge}
             </div>
             
-            <h4 class="text-lg font-bold text-white mb-2">${product.name}</h4>
-            <p class="text-slate-400 text-sm mb-4 flex-grow">Premium Account mit voller Garantie und Support.</p>
+            <h4 class="font-display text-xl font-bold text-white mb-3 tracking-wide leading-tight">${product.name}</h4>
+            <p class="text-gray-400 text-sm mb-6 flex-grow">Premium Account mit voller Garantie und Support.</p>
             
-            <div class="flex items-end justify-between mt-auto pt-4 border-t border-white/5">
+            <div class="flex items-end justify-between mt-auto pt-4 border-t border-white/10">
                 <div>
-                    <span class="text-slate-500 text-sm line-through">${product.oldPrice.toFixed(2)} €</span>
-                    <div class="text-2xl font-bold text-white">${product.price.toFixed(2)} €</div>
+                    ${hasVariants ? `<span class="price-label">ab</span>` : ''}
+                    <div class="price-tag">${product.price.toFixed(2)} €</div>
                 </div>
-                <button onclick="addToCart(${product.id})" 
-                        class="bg-white text-slate-900 hover:bg-brand-500 hover:text-white px-4 py-2 rounded-lg font-semibold transition-all flex items-center gap-2 shadow-lg shadow-white/5">
-                    Kaufen
+                <button onclick="${buttonAction}" 
+                        class="buy-button">
+                    ${buttonText}
                 </button>
             </div>
         </div>
@@ -138,9 +322,121 @@ function createProductCard(product) {
 }
 
 // ============================================
+// 🎯 VARIANTEN MODAL
+// ============================================
+function openVariantModal(productId) {
+    let product = null;
+    for (const categoryProducts of Object.values(products)) {
+        product = categoryProducts.find(p => p.id === productId);
+        if (product) break;
+    }
+
+    if (!product || !product.variants) return;
+
+    const modal = document.getElementById('variant-modal');
+    const modalTitle = document.getElementById('variant-modal-title');
+    const modalVariants = document.getElementById('modal-variants');
+
+    if (!modal || !modalTitle || !modalVariants) return;
+
+    modalTitle.innerText = product.name;
+    modalVariants.innerHTML = '';
+    
+    product.variants.forEach((variant, index) => {
+        const variantDiv = document.createElement('div');
+        variantDiv.className = 'variant-option bg-krieger-gray/30 rounded-lg p-5 cursor-pointer';
+        
+        variantDiv.innerHTML = `
+            <div class="flex justify-between items-start mb-3">
+                <h4 class="font-display text-xl font-bold text-white tracking-wide">${variant.name}</h4>
+                <span class="text-2xl font-bold text-white font-display">${variant.price.toFixed(2)} €</span>
+            </div>
+            ${variant.description ? `<p class="text-gray-400 text-sm mb-3">${variant.description}</p>` : ''}
+            ${variant.features ? `
+                <div class="flex gap-2 flex-wrap">
+                    ${variant.features.map(feature => `
+                        <span class="text-xs bg-white/10 text-white px-3 py-1 rounded border border-white/20 font-semibold">✓ ${feature}</span>
+                    `).join('')}
+                </div>
+            ` : ''}
+        `;
+        
+        variantDiv.addEventListener('click', () => {
+            selectVariant(productId, index);
+        });
+        
+        modalVariants.appendChild(variantDiv);
+    });
+
+    modal.classList.remove('hidden');
+    setTimeout(() => {
+        modal.classList.remove('opacity-0', 'pointer-events-none');
+    }, 10);
+    document.body.style.overflow = 'hidden';
+}
+
+function selectVariant(productId, variantIndex) {
+    let product = null;
+    for (const categoryProducts of Object.values(products)) {
+        product = categoryProducts.find(p => p.id === productId);
+        if (product) break;
+    }
+
+    if (!product || !product.variants) return;
+
+    const selectedVariant = product.variants[variantIndex];
+    const cartId = `variant_${productId}_${variantIndex}`;
+    
+    cart.push({
+        id: cartId,
+        name: `${product.name} - ${selectedVariant.name}`,
+        price: selectedVariant.price,
+        image: product.image,
+        stock: product.stock,
+        quantity: 1,
+        variant: selectedVariant.name
+    });
+
+    updateCartUI();
+    showToast(`${product.name} (${selectedVariant.name}) wurde hinzugefügt.`);
+    closeVariantModal();
+}
+
+function closeVariantModal() {
+    const modal = document.getElementById('variant-modal');
+    if (!modal) return;
+    
+    modal.classList.add('opacity-0', 'pointer-events-none');
+    setTimeout(() => {
+        modal.classList.add('hidden');
+    }, 300);
+    document.body.style.overflow = '';
+}
+
+// ============================================
 // 🛒 WARENKORB FUNKTIONEN
 // ============================================
-window.addToCart = function(productId) {
+
+function toggleCart() {
+    const panel = document.getElementById('cart-panel');
+    const overlay = document.getElementById('cart-overlay');
+    
+    if (!panel || !overlay) return;
+    
+    const isOpen = !panel.classList.contains('translate-x-full');
+
+    if (isOpen) {
+        panel.classList.add('translate-x-full');
+        overlay.classList.add('opacity-0', 'pointer-events-none');
+        document.body.style.overflow = '';
+    } else {
+        panel.classList.remove('translate-x-full');
+        overlay.classList.remove('opacity-0', 'pointer-events-none');
+        document.body.style.overflow = 'hidden';
+    }
+}
+
+function addToCart(productId) {
     let product = null;
     for (const categoryProducts of Object.values(products)) {
         product = categoryProducts.find(p => p.id === productId);
@@ -154,30 +450,46 @@ window.addToCart = function(productId) {
     if (existingItem) {
         existingItem.quantity += 1;
     } else {
-        cart.push({ ...product, quantity: 1 });
+        cart.push({ 
+            id: productId,
+            name: product.name,
+            price: product.price,
+            image: product.image,
+            stock: product.stock,
+            quantity: 1
+        });
     }
 
     updateCartUI();
     showToast(`${product.name} wurde hinzugefügt.`);
-};
+}
 
-window.removeFromCart = function(productId) {
-    cart = cart.filter(item => item.id !== productId);
+function removeFromCart(itemId) {
+    // itemId immer in die richtige Type umwandeln
+    cart = cart.filter(item => {
+        // Vergleiche als Strings
+        return String(item.id) !== String(itemId);
+    });
     updateCartUI();
-};
+}
 
-window.changeQuantity = function(productId, delta) {
-    const item = cart.find(item => item.id === productId);
-    if (!item) return;
+function changeQuantity(itemId, delta) {
+    // itemId immer in die richtige Type umwandeln
+    const item = cart.find(item => String(item.id) === String(itemId));
+    
+    if (!item) {
+        console.error('Item nicht gefunden:', itemId);
+        return;
+    }
 
     item.quantity += delta;
     
     if (item.quantity <= 0) {
-        removeFromCart(productId);
+        removeFromCart(itemId);
     } else {
         updateCartUI();
     }
-};
+}
 
 function updateCartUI() {
     const cartItemsContainer = document.getElementById('cart-items');
@@ -187,6 +499,8 @@ function updateCartUI() {
     const cartItemsCount = document.getElementById('cart-items-count');
     const cartTotal = document.getElementById('cart-total');
 
+    if (!cartItemsContainer || !cartCountBadge) return;
+
     const totalItems = cart.reduce((sum, item) => sum + item.quantity, 0);
     
     cartCountBadge.innerText = totalItems;
@@ -195,81 +509,198 @@ function updateCartUI() {
     } else {
         cartCountBadge.classList.add('scale-0');
     }
-    cartItemsCount.innerText = totalItems;
+    
+    if (cartItemsCount) cartItemsCount.innerText = totalItems;
 
     if (cart.length === 0) {
         cartItemsContainer.classList.add('hidden');
-        cartFooter.classList.add('hidden');
-        cartEmpty.classList.remove('hidden');
-        cartTotal.innerText = '0,00 €';
+        if (cartFooter) cartFooter.classList.add('hidden');
+        if (cartEmpty) cartEmpty.classList.remove('hidden');
+        if (cartTotal) cartTotal.innerText = '0,00 €';
+        // WICHTIG: Auch bei leerem Warenkorb speichern!
+        localStorage.setItem('kriegerCart', JSON.stringify(cart));
         return;
     }
 
     cartItemsContainer.classList.remove('hidden');
-    cartFooter.classList.remove('hidden');
-    cartEmpty.classList.add('hidden');
+    if (cartFooter) cartFooter.classList.remove('hidden');
+    if (cartEmpty) cartEmpty.classList.add('hidden');
 
-    cartItemsContainer.innerHTML = cart.map(item => `
-        <div class="cart-item-enter glass rounded-xl p-4 flex gap-4 items-center">
-            <img src="${item.image}" alt="${item.name}" 
-                 class="w-16 h-16 rounded-lg object-cover bg-slate-800 flex-shrink-0"
-                 onerror="this.src='https://placehold.co/100x100/1e293b/6366f1?text=${encodeURIComponent(item.name.substring(0,3))}'">
-            
-            <div class="flex-1 min-w-0">
-                <h4 class="text-sm font-semibold text-white truncate">${item.name}</h4>
-                <div class="text-brand-accent font-bold text-sm mt-1">${item.price.toFixed(2)} €</div>
+    // Warenkorb-Items rendern
+    cartItemsContainer.innerHTML = '';
+    
+    cart.forEach(item => {
+        const cartItemDiv = document.createElement('div');
+        cartItemDiv.className = 'cart-item';
+        cartItemDiv.dataset.itemId = item.id;
+        
+        cartItemDiv.innerHTML = `
+            <div class="flex gap-4 items-center">
+                <img src="${item.image}" alt="${item.name}" 
+                     class="w-20 h-20 rounded-lg object-cover border-2 border-white/10 flex-shrink-0"
+                     onerror="this.src='https://placehold.co/100x100/1a1a1a/ffffff?text=${encodeURIComponent(item.name.substring(0,3))}'">
                 
-                <div class="flex items-center gap-2 mt-2">
-                    <button onclick="changeQuantity(${item.id}, -1)" 
-                            class="w-6 h-6 rounded bg-white/5 hover:bg-white/10 text-white flex items-center justify-center transition-colors text-sm font-bold">−</button>
-                    <span class="text-sm text-white font-semibold w-6 text-center">${item.quantity}</span>
-                    <button onclick="changeQuantity(${item.id}, 1)" 
-                            class="w-6 h-6 rounded bg-white/5 hover:bg-white/10 text-white flex items-center justify-center transition-colors text-sm font-bold">+</button>
+                <div class="flex-1 min-w-0">
+                    <h4 class="font-display text-base font-bold text-white truncate tracking-wide">${item.name}</h4>
+                    <div class="text-white font-bold text-lg mt-1 font-display">${item.price.toFixed(2)} €</div>
+                    
+                    <div class="qty-control mt-3 flex items-center gap-2">
+                        <button class="qty-minus qty-btn" type="button" data-action="minus" data-id="${item.id}">−</button>
+                        <span class="qty-display">${item.quantity}</span>
+                        <button class="qty-plus qty-btn" type="button" data-action="plus" data-id="${item.id}">+</button>
+                    </div>
                 </div>
+
+                <button class="remove-btn p-2 text-gray-400 hover:text-white flex-shrink-0 self-start" 
+                        data-action="remove" 
+                        data-id="${item.id}" 
+                        title="Entfernen">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
+                    </svg>
+                </button>
             </div>
-
-            <button onclick="removeFromCart(${item.id})" 
-                    class="remove-btn p-2 rounded-lg text-slate-500 flex-shrink-0" title="Entfernen">
-                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
-                </svg>
-            </button>
-        </div>
-    `).join('');
-
+        `;
+        
+        cartItemsContainer.appendChild(cartItemDiv);
+    });
+    
     const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
-    cartTotal.innerText = total.toFixed(2).replace('.', ',') + ' €';
+    if (cartTotal) cartTotal.innerText = total.toFixed(2).replace('.', ',') + ' €';
+    
+    // ✅ WICHTIG: Warenkorb in localStorage speichern (für Cheat-Seite)
+    localStorage.setItem('kriegerCart', JSON.stringify(cart));
 }
 
-window.toggleCart = function() {
-    const panel = document.getElementById('cart-panel');
-    const overlay = document.getElementById('cart-overlay');
-    const isOpen = !panel.classList.contains('translate-x-full');
-
-    if (isOpen) {
-        panel.classList.add('translate-x-full');
-        overlay.classList.add('opacity-0', 'pointer-events-none');
-        document.body.style.overflow = '';
-    } else {
-        panel.classList.remove('translate-x-full');
-        overlay.classList.remove('opacity-0', 'pointer-events-none');
-        document.body.style.overflow = 'hidden';
-    }
-};
-
-// ============================================
-// 🔐 CHECKOUT - CODE GENERIEREN & DISCORD NOTIFY
-// ============================================
-window.checkout = function() {
-    if (cart.length === 0) return;
-
-    // Zufälligen Code generieren (Format: XXXX-XXXX-XXXX)
-    const code = generateRandomCode();
+// Event Delegation für Warenkorb - EINFACH & ZUVERLÄSSIG
+// Event Delegation für Warenkorb - MIT closest()
+document.addEventListener('DOMContentLoaded', () => {
+    const cartItemsContainer = document.getElementById('cart-items');
     
-    // Gesamtpreis berechnen
+    if (cartItemsContainer) {
+        cartItemsContainer.addEventListener('click', function(e) {
+            // Finde das nächste Elternelement mit data-action
+            // (wichtig wenn man auf SVG/Icons klickt!)
+            const button = e.target.closest('[data-action]');
+            
+            if (!button) return;
+            
+            const action = button.dataset.action;
+            const itemId = button.dataset.id;
+            
+            if (!action || !itemId) return;
+            
+            e.preventDefault();
+            e.stopPropagation();
+            
+            console.log(`Action: ${action}, Item ID: ${itemId}`);
+            
+            if (action === 'minus') {
+                changeQuantity(itemId, -1);
+            } else if (action === 'plus') {
+                changeQuantity(itemId, 1);
+            } else if (action === 'remove') {
+                removeFromCart(itemId);
+            }
+        });
+    }
+});
+
+// Event-Listener für Warenkorb-Buttons
+function attachCartEventListeners() {
+    const cartItemsContainer = document.getElementById('cart-items');
+    if (!cartItemsContainer) return;
+    
+    // Minus Buttons
+    cartItemsContainer.querySelectorAll('.qty-minus').forEach(button => {
+        button.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            const cartItem = this.closest('.cart-item');
+            const itemId = cartItem.dataset.itemId;
+            console.log('Minus geklickt:', itemId);
+            changeQuantity(itemId, -1);
+        });
+    });
+    
+    // Plus Buttons
+    cartItemsContainer.querySelectorAll('.qty-plus').forEach(button => {
+        button.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            const cartItem = this.closest('.cart-item');
+            const itemId = cartItem.dataset.itemId;
+            console.log('Plus geklickt:', itemId);
+            changeQuantity(itemId, 1);
+        });
+    });
+    
+    // Entfernen Buttons
+    cartItemsContainer.querySelectorAll('.remove-btn').forEach(button => {
+        button.addEventListener('click', function(e) {
+            e.preventDefault();
+            e.stopPropagation();
+            const cartItem = this.closest('.cart-item');
+            const itemId = cartItem.dataset.itemId;
+            console.log('Entfernen geklickt:', itemId);
+            removeFromCart(itemId);
+        });
+    });
+}
+
+// ============================================
+// 🔐 CHECKOUT & DISCORD
+// ============================================
+function checkout() {
+    // Spam-Schutz: Verhindere Mehrfachklicks
+    if (isCheckingOut) {
+        console.log('⚠️ Checkout läuft bereits...');
+        return;
+    }
+    
+    const checkoutBtn = document.getElementById('checkout-btn');
+    
+    // Flag setzen
+    isCheckingOut = true;
+    
+    // Button visuell deaktivieren
+    if (checkoutBtn) {
+        checkoutBtn.disabled = true;
+        checkoutBtn.style.cursor = 'not-allowed';
+        checkoutBtn.style.pointerEvents = 'none'; // Verhindert ALLE Klicks
+        checkoutBtn.innerHTML = `
+            <svg class="animate-spin h-5 w-5 text-black" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+            </svg>
+            WIRD VERARBEITET...
+        `;
+    }
+    
+    console.log('🛒 Checkout gestartet...');
+    
+    if (cart.length === 0) {
+        // Flag zurücksetzen
+        isCheckingOut = false;
+        
+        if (checkoutBtn) {
+            checkoutBtn.disabled = false;
+            checkoutBtn.style.cursor = 'pointer';
+            checkoutBtn.style.pointerEvents = 'auto';
+            checkoutBtn.innerHTML = `
+                ZUR KASSE
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                </svg>
+            `;
+        }
+        alert('Warenkorb ist leer!');
+        return;
+    }
+
+    const code = generateRandomCode();
     const total = cart.reduce((sum, item) => sum + (item.price * item.quantity), 0);
     
-    // Checkout-Daten für die nächste Seite speichern
     const checkoutData = {
         code: code,
         total: total,
@@ -279,16 +710,40 @@ window.checkout = function() {
     
     localStorage.setItem('checkoutData', JSON.stringify(checkoutData));
 
-    // Discord-Benachrichtigung senden
-    sendDiscordNotification(checkoutData);
+    sendDiscordNotification(checkoutData)
+        .then(() => {
+            console.log('✅ Discord-Nachricht gesendet!');
+            setTimeout(() => {
+                window.location.href = 'checkout.html';
+            }, 500); // Schnelle Weiterleitung
+        })
+        .catch(error => {
+            console.error('❌ Fehler:', error);
+            
+            // Flag nur bei Fehler zurücksetzen
+            isCheckingOut = false;
+            
+            if (checkoutBtn) {
+                checkoutBtn.disabled = false;
+                checkoutBtn.style.cursor = 'pointer';
+                checkoutBtn.style.pointerEvents = 'auto';
+                checkoutBtn.innerHTML = `
+                    ZUR KASSE
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor">
+                        <path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd" />
+                    </svg>
+                `;
+            }
+            
+            // Trotzdem weiterleiten
+            setTimeout(() => {
+                window.location.href = 'checkout.html';
+            }, 500);
+        });
+}
 
-    // Zur Checkout-Seite weiterleiten
-    window.location.href = 'checkout.html';
-};
-
-// Zufälligen Code generieren
 function generateRandomCode() {
-    const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; // Ohne I, O, 0, 1 (Verwechslungsgefahr)
+    const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
     let code = '';
     for (let i = 0; i < 12; i++) {
         if (i > 0 && i % 4 === 0) code += '-';
@@ -297,66 +752,53 @@ function generateRandomCode() {
     return code;
 }
 
-// Discord-Benachrichtigung senden
 async function sendDiscordNotification(checkoutData) {
-    if (!DISCORD_WEBHOOK_URL || DISCORD_WEBHOOK_URL === "HIER_DEINE_DISCORD_WEBHOOK_URL_EINFÜGEN") {
-        console.warn('Discord Webhook URL nicht konfiguriert!');
-        return;
+    if (!DISCORD_WEBHOOK_URL || DISCORD_WEBHOOK_URL.trim() === "") {
+        throw new Error('Webhook URL nicht konfiguriert');
     }
 
-    // Warenkorb als formatierte Liste
     const itemsList = checkoutData.items.map(item => 
         `• **${item.name}** x${item.quantity} = ${(item.price * item.quantity).toFixed(2)} €`
     ).join('\n');
 
     const embed = {
-        title: " Neue Bestellung eingegangen!",
-        color: 0x6366f1, // Brand-Farbe (Indigo)
+        title: "🛒 Neue Bestellung eingegangen!",
+        color: 0xffffff,
         fields: [
-            {
-                name: " Bestell-Code",
-                value: `\`${checkoutData.code}\``,
-                inline: true
-            },
-            {
-                name: "💰 Gesamtpreis",
-                value: `**${checkoutData.total.toFixed(2).replace('.', ',')} €**`,
-                inline: true
-            },
-            {
-                name: "📦 Artikel",
-                value: itemsList
-            },
-            {
-                name: "🕐 Zeitpunkt",
-                value: new Date(checkoutData.timestamp).toLocaleString('de-DE')
-            }
+            { name: "🔑 Bestell-Code", value: `\`${checkoutData.code}\``, inline: true },
+            { name: "💰 Gesamtpreis", value: `**${checkoutData.total.toFixed(2).replace('.', ',')} €**`, inline: true },
+            { name: "📦 Artikel", value: itemsList || "Keine Artikel", inline: false },
+            { name: "🕐 Zeitpunkt", value: new Date(checkoutData.timestamp).toLocaleString('de-DE'), inline: false }
         ],
-        footer: {
-            text: "DigitalVault Shop"
-        },
+        footer: { text: "KRIEGER Shop" },
         timestamp: checkoutData.timestamp
     };
 
-    try {
-        await fetch(DISCORD_WEBHOOK_URL, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-                content: "🔔 **Neue Bestellung!** Bitte Discord-Ticket öffnen und Code einlösen.",
-                embeds: [embed]
-            })
-        });
-        console.log('Discord-Benachrichtigung gesendet!');
-    } catch (error) {
-        console.error('Fehler beim Senden der Discord-Nachricht:', error);
+    const payload = {
+    content: `<@&1522544910916518008> 🔔 **Neue Bestellung!**`,
+    embeds: [embed]
+};
+
+    const response = await fetch(DISCORD_WEBHOOK_URL, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(payload)
+    });
+    
+    if (response.ok) {
+        return true;
+    } else {
+        throw new Error(`Discord API Error: ${response.status}`);
     }
 }
 
-// Toast Benachrichtigung
 function showToast(message) {
     const toast = document.getElementById('toast');
-    document.getElementById('toast-message').innerText = message;
+    if (!toast) return;
+    
+    const toastMessage = document.getElementById('toast-message');
+    if (toastMessage) toastMessage.innerText = message;
+    
     toast.classList.remove('translate-y-24');
     
     setTimeout(() => {
